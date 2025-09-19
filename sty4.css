@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Mali&display=swap');
+
+body {
+  font-family: 'Mali', cursive;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #FAF3E0, #F6E4C1);
+  color: #5C432D;
+  line-height: 1.7;
+}
+
+/* คอนเทนเนอร์ */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+/* หัวข้อ */
+h1, h2 {
+  text-align: center;
+  color: #704214;
+  text-shadow: 1px 1px 1px #fff;
+  margin-bottom: 10px;
+}
+h3, h4 {
+  text-align: center;
+  color: #5c432d;
+  margin-bottom: 6px;
+}
+
+/* กล่องเนื้อหา */
+.nk, .ns, .ms, .n, .nsm, .mk, .mkk, .foot {
+  background: #FFF8E7;
+  border-radius: 25px;
+  padding: 25px;
+  margin: 25px 0;
+  border: 2px dashed #E1CBB2;
+  box-shadow: 0 6px 18px rgba(160, 120, 90, 0.1);
+  position: relative;
+}
+
+/* ไอคอนตกแต่ง */
+.nk::before,
+.ns::before,
+.mk::before {
+  content: "🍁";
+  font-size: 2rem;
+  position: absolute;
+  top: -15px;
+  left: -10px;
+}
+
+/* รูปภาพ */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(190, 150, 100, 0.2);
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.02);
+}
+
+/* ปุ่มกลับ */
+.goo img {
+  width: 60px;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+.goo img:hover {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+/* ฟุตเตอร์ */
+.foot {
+  background: #F3E2C7;
+  text-align: center;
+  border: 2px dotted #D8B08C;
+  padding: 20px;
+  border-radius: 15px;
+}
+.foot a {
+  color: #A0522D;
+  text-decoration: none;
+}
+.foot a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .goo img {
+    width: 50px;
+  }
+}

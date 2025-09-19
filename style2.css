@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Mali&display=swap');
+
+body {
+  font-family: 'Mali', cursive;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #E6F0FF, #F3ECF9);
+  color: #444;
+  line-height: 1.7;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+
+h1, h2 {
+  text-align: center;
+  color: #a378c2;
+  text-shadow: 1px 1px 2px #fff;
+  margin-bottom: 10px;
+}
+h3, h4 {
+  text-align: center;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+
+.nk, .ns, .ms, .n, .nsm, .mk, .mkk, .foot {
+  background: #FFEDF5;
+  border-radius: 25px;
+  padding: 25px;
+  margin: 25px 0;
+  border: 2px dashed #FDEFF2;
+  box-shadow: 0 6px 16px rgba(200, 170, 255, 0.15);
+  position: relative;
+}
+
+
+.nk::before,
+.ns::before,
+.mk::before {
+  content: "💐";
+  font-size: 2rem;
+  position: absolute;
+  top: -15px;
+  left: -10px;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(170, 160, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.03);
+}
+
+/* ปุ่มกลับ */
+.goo img {
+  width: 60px;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+.goo img:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+/* ฟุตเตอร์ */
+.foot {
+  background: #f7f0ff;
+  text-align: center;
+  border: 2px dotted #e4d7f2;
+  padding: 20px;
+  border-radius: 15px;
+}
+.foot a {
+  color: #a067bf;
+  text-decoration: none;
+}
+.foot a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .goo img {
+    width: 50px;
+  }
+}

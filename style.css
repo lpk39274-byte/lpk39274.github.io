@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Mali&display=swap');
+
+body {
+  font-family: 'Mali', cursive;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #FFF9E6, #FFF2B2);
+  color: #4a4a4a;
+  line-height: 1.7;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+
+h1, h2 {
+  text-align: center;
+  color: #d4a70d;
+  text-shadow: 1px 1px 1px #fff;
+  margin-bottom: 12px;
+}
+h3, h4 {
+  text-align: center;
+  color: #6a5e3f;
+  margin-bottom: 8px;
+}
+
+
+.nk, .ns, .ms, .n, .nsm, .mk, .mkk, .foot {
+  background: #FFF9E6;
+  border-radius: 25px;
+  padding: 25px;
+  margin: 25px 0;
+  border: 2px dashed #FCECCF;
+  box-shadow: 0 6px 18px rgba(255, 222, 128, 0.3);
+  position: relative;
+}
+
+
+.nk::before, .ns::before, .mk::before {
+  content: "🌼";
+  font-size: 2rem;
+  position: absolute;
+  top: -15px;
+  left: -10px;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  margin: 15px auto;
+  box-shadow: 0 4px 10px rgba(250, 205, 100, 0.3);
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.03);
+}
+
+
+.goo img {
+  width: 60px;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+.goo img:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+
+.foot {
+  background: #FCECCF;
+  text-align: center;
+  border: 2px dotted #FFE7A0;
+  padding: 20px;
+  border-radius: 15px;
+  color: #8a6c29;
+}
+.foot a {
+  color: #d4a70d;
+  text-decoration: none;
+}
+.foot a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .goo img {
+    width: 50px;
+  }
+}
